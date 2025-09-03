@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(https://imgs.search.brave.com/_ScJTtXcAk_zsGqb4TFFOzrzSLVQQXsUUWBgB8WEJ6o/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9lbGVnYW50LWJs/YWNrLWJhY2tncm91/bmRfMTQyNi02NTk5/LmpwZz9zZW10PWFp/c19pbmNvbWluZyZ3/PTc0MCZxPTgw);
+    background-size: 500%;
+    background-repeat: no-repeat;
+}
+
+#container {
+    width: 500px;
+    border: 3px solid #463f3a;
+    margin-top: 10%;
+    margin-left: 33%;
+    border-radius: 1.5rem;
+    padding: 1rem;
+    margin-bottom: 10rem;
+}
+
+input {
+    width: 400px;
+    padding: 1rem;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 33px;
+    border: 1px solid #f9f7f3;
+    border-radius: 3rem;
+    background-color: transparent;
+    outline: none;
+    color: white;
+}
+
+button {
+    width: 400px;
+    padding: 1rem;
+    background-color: transparent;
+    outline: none;
+    color: white;
+    margin-top: 0.5rem;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    border-radius: 1rem;
+    background-color: #eddcd2;
+    color: #1c2541;
+    font-weight: bolder;
+    font-size: larger;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.todo-items {
+    width: 500px;
+    margin-left: 2px;
+    display: flex;
+    justify-content: flex-start;
+    background-color: transparent;
+    margin-top: 5px;
+    border: 2px solid #39353b;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-sizing: border-box;
+    gap: 16px;
+}
+
+.title-head {
+    font-size: 30px;
+    font-family: cursive;
+    font-weight: 500;
+    margin-left: 10px;
+    color: #f5ebe0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex: 1;
+}
+
+.newDelete {
+    width: 100px;
+    padding: 0.5rem;
+    align-items: center;
+    background-color: #ef233c;
+    margin-right: 10px;
+}
+
+.newDelete:hover {
+    cursor: pointer;
+}
+
+.edit {
+    width: 100px;
+    padding: 0.5rem;
+    align-items: center;
+    background-color: #2ec4b6;
+}
+
+.edit:hover {
+    cursor: pointer;
+}
+
+h1 {
+    color: #cb997e;
+    margin-left: 160px;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.edit-input {
+    width: 100px;
+}
+
+.edit-input:hover {
+    cursor: pointer;
+}
